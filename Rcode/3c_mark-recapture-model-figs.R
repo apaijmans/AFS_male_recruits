@@ -99,18 +99,20 @@ saveRDS(p_S, here("Figs", "p_S_model.rds"))
 
 
 brown0 <- "#D4BC8C"
-brown1 <- "#B0925B"  # lighter brown
+brown1 <- "#B0925B"  # lighter brown 
 brown2 <- "#907645"  # darker brown
 brown3 <- "#765F36"
 brown4 <- "#5E4B28"
-brown5 <- "#3A2E17"
+brown5 <- "#4C3D20"
+brown6 <- "#241C0E"
 
 shapes <- c(16,  # filled circle
             17,  # filled triangle up
             8,   # *
-            18,  # filled diamond
+            25,  # fillable triangle down
             15,  # filled square
-            25)  # fillable triangle down
+            18,  # filled diamond
+            4)   # x (cross)
 
 p_R <- ggplot(data=Psi.df)+
   geom_line(aes(x=year,y=estimate,colour=Age),position=position_dodge(width=0.35),linewidth=1)+
@@ -120,11 +122,11 @@ p_R <- ggplot(data=Psi.df)+
   xlab("Year")+
   scale_colour_manual(
     name="Age",
-    values = c("7" = brown0, "8" = brown1, "9" = brown2, "10" = brown3, "11" = brown4, "12" = brown5)) +
-  scale_fill_manual(values = c("7" = brown0, "8" = brown1, "9" = brown2, "10" = brown3, "11" = brown4, "12" = brown5)) +
+    values = c("6" = brown0, "7" = brown1, "8" = brown2, "9" = brown3, "10" = brown4, "11" = brown5, "12" = brown6)) +
+  scale_fill_manual(values = c("6" = brown0, "7" = brown1, "8" = brown2, "9" = brown3, "10" = brown4, "11" = brown5, "12" = brown6)) +
   scale_shape_manual(values = shapes) +
   scale_x_continuous(breaks=seq(2010,2020,by=5),minor_breaks=seq(2006,2021,by=1)) +
-  ylim(0.0, 0.63) + # make a bit extra space at the top so that the labels do not overlap
+  coord_cartesian(ylim = c(0, max(Psi.df$highCI) * 1)) + 
   gglayer_theme 
 
 p_R
