@@ -8,7 +8,7 @@ The input data for this analysis were produced by a recapture analysis maintaine
 
 The Zenodo repository contains the following input files:
 - `all_msat_genotypes_uniqueID.xlsx` — microsatellite genotypes with duplicate individuals flagged
-- `male_pups_pheno_data.xlsx` — fitness data for male pups
+- `male_pups_pheno_data.xlsx` — sex and birth year of male pups male pups
 - `sMLH_msats_male_pups.xlsx` — standardised multilocus heterozygosity (sMLH) values calculated from the microsatellite data
 
 Furthmore, we used SAM index data for our analyses. The SAM index data were downloaded from http://www.nerc-bas.ac.uk/icd/gjma/sam.html on the 3rd of April 2024, and are located in the `Data/raw/` folder.
