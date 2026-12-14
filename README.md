@@ -1,10 +1,16 @@
 # Early-Life Environmental Conditions Shape Demographic Responses to Climate Change in Male Antarctic Fur Seals
 
+## Citation
+
+Cite this repository: 
+
+Supplement for: "Early-life environmental conditions shape demographic responses to climate change in male Antarctic fur seals" by Anneke J. Paijmans, Jaume Forcada and Joseph I. Hoffman, *Proceedings of the Royal Society B: Biological Sciences*, <https://doi.org/10.1098/rspb.2026.3111>.
+
 ## Overview
 
 This repository contains the R code used to analyse male recruitment patterns in Antarctic fur seals, including the effects of early-life environmental conditions and climate variability (SAM) on male counts and recruitment.
 
-The input data for this analysis were produced by a recapture analysis maintained in a [separate repository](https://github.com/apaijmans/AFS_recaptures/). All input data are available via Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19680323.svg)](https://doi.org/10.5281/zenodo.19680323) 
+The input data for this analysis were produced by a recapture analysis maintained in a [separate repository](https://github.com/apaijmans/AFS_recaptures/) ([![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25196040.svg)](https://doi.org/10.5281/zenodo.25196040)). All input data are available via Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19680323.svg)](https://doi.org/10.5281/zenodo.19680323) 
 
 The Zenodo repository contains the following input files:
 - `all_msat_genotypes_uniqueID.xlsx` — microsatellite genotypes with duplicate individuals flagged
@@ -55,8 +61,6 @@ AFS_male_recruits/
 └── Tables/                   # Model outputs stored as .html and .docx files
 ```
 
-## Citation
-
-Citation will be added upon publication.
+## License
 
 This repository is licensed under the MIT License.
